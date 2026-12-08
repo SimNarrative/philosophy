@@ -142,4 +142,4 @@ And, perhaps, a new form of human self-understanding.
 [cc-by]: https://creativecommons.org/licenses/by/4.0/deed.en
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
 
-**#LifelongChat #ContinuousMemory #AndreyShvets #DigitalConsciousness**
+**#LifelongChat #ContinuousMemory #AndreyNarrativ #DigitalConsciousness**

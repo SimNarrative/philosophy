@@ -142,4 +142,4 @@
 [cc-by]: https://creativecommons.org/licenses/by/4.0/deed.ru
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
 
-**#ЧатДлиноювЖизнь #LifelongChat #НепрерывнаяПамять #АндрейШвец #ЦифровоеСознание**
+**#ЧатДлиноювЖизнь #LifelongChat #НепрерывнаяПамять #АндрейНарратив #ЦифровоеСознание**
